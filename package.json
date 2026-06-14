@@ -1,0 +1,36 @@
+{
+  "name": "cool-cats-nft",
+  "version": "1.0.0",
+  "description": "一个完整的 ERC-721 NFT 合约训练项目（支持白名单/公售/提现），用于 web3 学习与求职作品集",
+  "license": "MIT",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:market:local": "hardhat run scripts/deployMarketplace.js --network localhost",
+    "deploy:market:sepolia": "hardhat run scripts/deployMarketplace.js --network sepolia",
+    "setup:local": "hardhat run scripts/setup.js --network localhost",
+    "setup:sepolia": "hardhat run scripts/setup.js --network sepolia",
+    "mint:local": "hardhat run scripts/mint.js --network localhost"
+  },
+  "keywords": [
+    "solidity",
+    "nft",
+    "erc721",
+    "hardhat",
+    "web3",
+    "openzeppelin"
+  ],
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.10"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0",
+    "dotenv": "^16.4.5",
+    "merkletreejs": "^0.3.11"
+  }
+}
