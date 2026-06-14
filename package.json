@@ -14,6 +14,8 @@
     "deploy:market:sepolia": "hardhat run scripts/deployMarketplace.js --network sepolia",
     "setup:local": "hardhat run scripts/setup.js --network localhost",
     "setup:sepolia": "hardhat run scripts/setup.js --network sepolia",
+    "deploy:swap:local": "hardhat run scripts/deploySwap.js --network localhost",
+    "deploy:swap:sepolia": "hardhat run scripts/deploySwap.js --network sepolia",
     "mint:local": "hardhat run scripts/mint.js --network localhost"
   },
   "keywords": [
